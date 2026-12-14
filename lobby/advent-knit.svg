@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 48" width="64" height="48" fill="black">
+  <!-- An eight-petal knit rose alternating with a small diamond. -->
+  <defs>
+    <path id="petal" d="M0 -1.5 -1.6 -4v-2L0 -9l1.6 3v2z"/>
+  </defs>
+  <g transform="translate(16 12)">
+    <use href="#petal"/><use href="#petal" transform="rotate(45)"/>
+    <use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
+    <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/>
+    <use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+    <path d="m0 -1.5 1.5 1.5L0 1.5 -1.5 0z"/>
+  </g>
+  <path d="m48 30 6 6-6 6-6-6Zm0 3-3 3 3 3 3-3Z" fill-rule="evenodd"/>
+  <path d="m48 10 2 2-2 2-2-2Zm-32 24 2 2-2 2-2-2Z"/>
+</svg>

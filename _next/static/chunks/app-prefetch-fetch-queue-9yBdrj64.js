@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./app-prefetch-fetch-queue-CNw9BEY0.js";export{r as cancelAppPrefetchFetch,t as promoteAppPrefetchFetch,n as releaseAppPrefetchFetchSlot,e as scheduleAppPrefetchFetch};

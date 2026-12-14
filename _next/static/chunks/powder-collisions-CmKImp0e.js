@@ -1,0 +1,1 @@
+import{t as e}from"./park-collisions-DYpJuXP-.js";var t={radius:.06,height:2.2,reach:.3},n=class extends e{constructor(...t){super(...t),this.firs=new e}addFir(e,n,r,i){this.firs.addPost(e,n,r,i,t.radius,t.height)}sweep(e,n,r,i=``){let a=super.sweep(e,n,r,i),o=this.firs.sweep(e,n,r*t.reach,i);return!o||!a?o??a:o.t<a.t||o.t===a.t&&o.depth>a.depth?o:a}};export{n as t};
